@@ -1,688 +1,434 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080811">
-  <meta name="description" content="ZYCO GAMING - Play, Compete and Win. Explore Free Fire gaming, tournaments and videos.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>ZYCO GAMING | Play Beyond Limits</title>
+<title>Web Development | Professional Website Design & Development</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<meta name="description" content="Professional web development services including website design, responsive development, SEO optimization, website security and bug testing.">
+<meta name="keywords" content="Web Development, Website Design, Website Developer India, SEO, Website Security, Bug Testing">
+<meta name="author" content="Web Development">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080811">
 
-    html {
-      scroll-behavior: smooth;
-    }
+<link rel="canonical" href="https://rejaulkha.github.io/mywebsite/">
 
-    body {
-      background: #080811;
-      color: #fff;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-    }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
+body {
+    font-family: Arial, sans-serif;
+    background: #080811;
+    color: #fff;
+    line-height: 1.6;
+}
 
-    .container {
-      width: 90%;
-      max-width: 1150px;
-      margin: auto;
-    }
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
 
-    header {
-      background: rgba(10,10,22,.95);
-      border-bottom: 1px solid #27213c;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
+header {
+    background: rgba(8,8,17,0.95);
+    border-bottom: 1px solid #24203b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
 
+nav {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #b47aff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #b47aff;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background:
+    radial-gradient(circle at center, #30145c 0%, #100c20 40%, #080811 75%);
+}
+
+.hero-content {
+    max-width: 850px;
+    margin: auto;
+    padding: 90px 0;
+}
+
+.tag {
+    color: #c69aff;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 70px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #b47aff;
+}
+
+.hero p {
+    color: #c5c0d1;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: linear-gradient(90deg,#792bdb,#b45cff);
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 7px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #963eff;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #a65aff;
+}
+
+section {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    color: #c18aff;
+}
+
+.section-title p {
+    color: #aaa3ba;
+    margin-top: 10px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #11101d;
+    border: 1px solid #302044;
+    border-radius: 13px;
+    padding: 28px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #a45cff;
+    box-shadow: 0 0 20px #6123a833;
+}
+
+.card .icon {
+    font-size: 35px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #c18aff;
+}
+
+.card p {
+    color: #bcb7c8;
+    font-size: 14px;
+}
+
+.about {
+    background: #0d0b18;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content p {
+    color: #c1bbce;
+    margin-top: 15px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 25px;
+}
+
+.skills span {
+    background: #1a1230;
+    border: 1px solid #62369a;
+    padding: 10px 17px;
+    border-radius: 30px;
+    color: #d6b6ff;
+    font-size: 14px;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact-box {
+    max-width: 650px;
+    margin: auto;
+    background: #11101d;
+    border: 1px solid #382451;
+    border-radius: 15px;
+    padding: 35px 20px;
+}
+
+.contact-box p {
+    color: #c1bbce;
+    margin: 12px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #302044;
+    color: #9992a8;
+    font-size: 13px;
+}
+
+@media(max-width:700px) {
     nav {
-      min-height: 75px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
+        flex-direction: column;
+        padding: 15px 0;
     }
 
-    .logo {
-      font-size: 27px;
-      font-weight: 900;
-      color: #a879ff;
-      letter-spacing: 2px;
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    .logo span {
-      color: white;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 25px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      color: #c8c5d5;
-      font-size: 14px;
-      transition: .3s;
-    }
-
-    .nav-links a:hover {
-      color: #b38aff;
-    }
-
-    .menu-btn {
-      display: none;
-      background: none;
-      border: none;
-      color: white;
-      font-size: 27px;
-      cursor: pointer;
+    nav a {
+        font-size: 12px;
     }
 
     .hero {
-      min-height: 590px;
-      display: flex;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(ellipse at 80% 45%, #49207855, transparent 55%),
-        linear-gradient(130deg,#080811,#111020);
-    }
-
-    .hero-content {
-      max-width: 720px;
-      padding: 100px 0;
-      position: relative;
-      z-index: 2;
-    }
-
-    .tag {
-      display: inline-block;
-      padding: 7px 15px;
-      border: 1px solid #8252d8;
-      border-radius: 30px;
-      color: #c7a6ff;
-      font-size: 12px;
-      letter-spacing: 2px;
-      margin-bottom: 22px;
-    }
-
-    .hero h1 {
-      font-size: clamp(48px, 9vw, 88px);
-      line-height: 1.05;
-      font-weight: 900;
-      letter-spacing: -3px;
-    }
-
-    .hero h1 span {
-      color: #a879ff;
-      text-shadow: 0 0 35px #8c4cff66;
-    }
-
-    .hero p {
-      color: #aaa7bc;
-      max-width: 540px;
-      margin: 25px 0 32px;
-      font-size: 16px;
-    }
-
-    .buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .btn {
-      padding: 13px 24px;
-      border-radius: 7px;
-      display: inline-block;
-      font-weight: bold;
-      transition: .3s;
-      cursor: pointer;
-    }
-
-    .primary {
-      background: linear-gradient(120deg,#8144ed,#b05cff);
-      color: white;
-      box-shadow: 0 5px 25px #974dff44;
-    }
-
-    .secondary {
-      border: 1px solid #7552a5;
-      color: white;
-    }
-
-    .btn:hover {
-      transform: translateY(-4px);
+        min-height: 480px;
     }
 
     section {
-      padding: 85px 0;
-    }
-
-    .section-title {
-      text-align: center;
-      margin-bottom: 45px;
-    }
-
-    .section-title small {
-      color: #ae83ff;
-      letter-spacing: 3px;
-      font-weight: bold;
+        padding: 65px 0;
     }
 
     .section-title h2 {
-      font-size: 35px;
-      margin-top: 8px;
-    }
-
-    .section-title p {
-      color: #9995aa;
-      margin-top: 8px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3,1fr);
-      gap: 22px;
-    }
-
-    .card {
-      background: #121222;
-      border: 1px solid #28243c;
-      border-radius: 14px;
-      padding: 27px;
-      transition: .3s;
-    }
-
-    .card:hover {
-      transform: translateY(-7px);
-      border-color: #995eff;
-      box-shadow: 0 10px 35px #8c4cff22;
-    }
-
-    .card-icon {
-      font-size: 38px;
-      margin-bottom: 18px;
-    }
-
-    .card h3 {
-      font-size: 21px;
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      color: #a5a1b4;
-      font-size: 14px;
-    }
-
-    .card-link {
-      display: inline-block;
-      color: #b58bff;
-      margin-top: 18px;
-      font-size: 14px;
-      font-weight: bold;
-    }
-
-    .tournament {
-      background: linear-gradient(120deg,#171029,#10101d);
-      border-top: 1px solid #29203e;
-      border-bottom: 1px solid #29203e;
-    }
-
-    .tournament-box {
-      border: 1px solid #7544c5;
-      border-radius: 16px;
-      padding: 35px;
-      text-align: center;
-      background: #171326;
-    }
-
-    .tournament-box h3 {
-      font-size: 28px;
-      color: #c29aff;
-      margin-bottom: 12px;
-    }
-
-    .tournament-box p {
-      color: #aaa5ba;
-      margin-bottom: 24px;
-    }
-
-    .video-box {
-      min-height: 200px;
-      background:
-        radial-gradient(circle at center,#40216a,#121222 70%);
-      border: 1px solid #44305d;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      text-align: center;
-      padding: 25px;
-    }
-
-    .play-icon {
-      font-size: 55px;
-      color: #c09aff;
-    }
-
-    .video-box p {
-      color: #aaa5ba;
-      margin-top: 8px;
-    }
-
-    .community {
-      text-align: center;
-      background: linear-gradient(120deg,#26133f,#111020);
-    }
-
-    .community h2 {
-      font-size: 35px;
-      margin-bottom: 12px;
-    }
-
-<!-- ZYCO PROFESSIONAL GAMING ARENA -->
-<section class="gaming-arena" id="gaming">
-  <div class="gaming-container">
-
-    <div class="gaming-heading">
-      <span>WELCOME TO MY GAMING WORLD</span>
-      <h2>ZYCO <b>GAMING ARENA</b></h2>
-      <p>Play Smart. Aim Perfect. Dominate Every Match.</p>
-    </div>
-
-    <div class="gamer-profile">
-      <div class="gamer-avatar">Z</div>
-      <div>
-        <h3>ZYCO GAMER</h3>
-        <p>Free Fire India Creator</p>
-        <span class="online-dot">● ACTIVE GAMER</span>
-      </div>
-    </div>
-
-    <div class="gaming-cards">
-
-      <div class="game-card">
-        <span class="game-icon">🔥</span>
-        <h3>FREE FIRE INDIA</h3>
-        <p>Battle Royale Gaming</p>
-        <span class="game-tag">MAIN GAME</span>
-      </div>
-
-      <div class="game-card">
-        <span class="game-icon">🎯</span>
-        <h3>ONE TAP KING</h3>
-        <p>Precision Headshot Gameplay</p>
-        <span class="game-tag">HEADSHOT MODE</span>
-      </div>
-
-      <div class="game-card">
-        <span class="game-icon">⚡</span>
-        <h3>3 FINGER PRO</h3>
-        <p>Fast Movement & Control</p>
-        <span class="game-tag">GAMEPLAY STYLE</span>
-      </div>
-
-      <div class="game-card">
-        <span class="game-icon">👑</span>
-        <h3>ZYCO STYLE</h3>
-        <p>Funny Gaming & Epic Moments</p>
-        <span class="game-tag">CREATOR MODE</span>
-      </div>
-
-    </div>
-
-    <div class="gaming-footer">
-      <h2>READY TO ENTER THE ARENA?</h2>
-      <p>Follow ZYCO and Join the Gaming Community.</p>
-      <a href="https://www.instagram.com/" target="_blank">
-        FOLLOW ZYCO ↗
-      </a>
-    </div>
-
-  </div>
-</section>
-
-    .community p {
-      color: #bbb4ca;
-      margin-bottom: 25px;
-    }
-
-    footer {
-      background: #06060d;
-      padding: 35px 0;
-      text-align: center;
-      border-top: 1px solid #252137;
-    }
-
-    footer p {
-      color: #9995aa;
-      font-size: 13px;
-    }
-
-    footer .logo {
-      margin-bottom: 10px;
-      display: inline-block;
-    }
-
-    @media(max-width:750px) {
-      .menu-btn {
-        display: block;
-      }
-
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 75px;
-        left: 0;
-        width: 100%;
-        background: #10101e;
-        padding: 25px;
-        flex-direction: column;
-        border-bottom: 1px solid #45305f;
-      }
-
-      .nav-links.active {
-        display: flex;
-      }
-
-      .cards {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        min-height: 520px;
-      }
-
-      .hero h1 {
-        letter-spacing: -2px;
-      }
-
-      section {
-        padding: 65px 0;
-      }
-
-      .section-title h2 {
         font-size: 29px;
-      }
     }
-  </style> 
-  
-<title>ZYCO GAMING | Free Fire Gaming Creator</title>
-
-<meta name="description"
-content="Welcome to ZYCO GAMING. Explore Free Fire gameplay, funny gaming moments, epic headshots and the ZYCO gaming community.">
-
-<meta name="theme-color" content="#070914">
-  
+}
+</style>
 </head>
 
 <body>
 
 <header>
-  <div class="container">
-    <nav>
-      <a href="#" class="logo">ZYCO<span>.</span></a>
+<div class="container">
+<nav>
+<div class="logo">WEB DEVELOPMENT</div>
 
-      <button class="menu-btn" id="menuBtn"
-        aria-label="Open menu" aria-expanded="false">☰</button>
-
-      <ul class="nav-links" id="navLinks">
-        
-<li><a href="index.html">Home</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="#gaming">Gaming</a></li>
-<li><a href="#social">Social</a></li>
-<li><a href="contact.html">Contact</a></li>
-
-      </ul>
-    </nav>
-  </div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
 </header>
 
 <main>
 
-  <section class="hero" id="home">
-    <div class="container">
-      <div class="hero-content">
-        <div class="tag">WELCOME TO ZYCO GAMING</div>
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
 
-        <h1>
-          PLAY BEYOND<br>
-          <span>LIMITS.</span>
-        </h1>
+<div class="tag">CREATIVE • MODERN • PROFESSIONAL</div>
 
-        <p>
-          Enter the world of gaming. Explore Free Fire,
-          enjoy epic gameplay and join the ZYCO gaming community.
-        </p>
+<h1>Build Your <span>Digital Future</span></h1>
 
-  <section id="games">
-    <div class="container">
+<p>
+We create modern, responsive and professional websites
+that help businesses grow online. From website design
+to SEO and security, build your digital presence with us.
+</p>
 
-      <div class="section-title">
-        <small>EXPLORE</small>
-        <h2>OUR GAMING WORLD</h2>
-        <p>Discover your next gaming adventure.</p>
-      </div>
+<a href="#services" class="btn">Explore Services</a>
+<a href="#contact" class="btn btn-outline">Contact Us</a>
 
-      <div class="cards">
+</div>
+</div>
+</section>
 
-        <div class="card">
-          <div class="card-icon">🔥</div>
-          <h3>Free Fire</h3>
-          <p>Headshots, intense battles and amazing gameplay.</p>
-          <a href="#videos" class="card-link">Explore →</a>
-        </div>
+<section id="services">
+<div class="container">
 
-        <div class="card">
-          <div class="card-icon">🏆</div>
-          <h3>Esports</h3>
-          <p>Competitive gaming, challenges and tournaments.</p>
-          <a href="#tournament" class="card-link">Explore →</a>
-        </div>
+<div class="section-title">
+<h2>Our Services</h2>
+<p>Professional solutions for your online business.</p>
+</div>
 
-        <div class="card">
-          <div class="card-icon">🎮</div>
-          <h3>Gaming Community</h3>
-          <p>Connect with gamers and enjoy the gaming world.</p>
-          <a href="#community" class="card-link">Explore →</a>
-        </div>
+<div class="cards">
 
-      </div>
-    </div>
-  </section>
+<div class="card">
+<div class="icon">🎨</div>
+<h3>Website Design</h3>
+<p>Modern, attractive and professional website designs for businesses and personal brands.</p>
+</div>
 
-  <section class="tournament" id="tournament">
-    <div class="container">
-      <div class="section-title">
-        <small>COMPETE & WIN</small>
-        <h2>TOURNAMENT HUB</h2>
-        <p>Get ready for exciting gaming battles.</p>
-      </div>
+<div class="card">
+<div class="icon">💻</div>
+<h3>Web Development</h3>
+<p>Fast, functional and user-friendly websites built with modern web technologies.</p>
+</div>
 
-      <div class="tournament-box">
-        <h3>COMING SOON</h3>
-        <p>
-          ZYCO Gaming Tournament updates and registration
-          information will appear here.
-        </p>
-        <a href="#community" class="btn primary">STAY CONNECTED</a>
-      </div>
-    </div>
-  </section>
+<div class="card">
+<div class="icon">📱</div>
+<h3>Responsive Design</h3>
+<p>Websites that work smoothly on mobile phones, tablets and desktop computers.</p>
+</div>
 
-      <div class="cards">
+<div class="card">
+<div class="icon">🔍</div>
+<h3>SEO Optimization</h3>
+<p>Search engine friendly website structure, metadata and technical SEO improvements.</p>
+</div>
 
-        <div class="video-box">
-          <div class="play-icon">▶</div>
-          <h3>Funny Gameplay</h3>
-          <p>Funny gaming moments coming soon.</p>
-        </div>
+<div class="card">
+<div class="icon">🔒</div>
+<h3>Website Security</h3>
+<p>Security best practices, HTTPS checks and website configuration reviews.</p>
+</div>
 
-        <div class="video-box">
-          <div class="play-icon">▶</div>
-          <h3>Headshot Moments</h3>
-          <p>Epic Free Fire highlights coming soon.</p>
-        </div>
+<div class="card">
+<div class="icon">🧪</div>
+<h3>Bug Testing</h3>
+<p>Website testing for broken links, HTML/CSS issues and performance problems.</p>
+</div>
 
-        <div class="video-box">
-          <div class="play-icon">▶</div>
-          <h3>Gaming Montages</h3>
-          <p>Best gaming edits coming soon.</p>
-        </div>
+</div>
+</div>
+</section>
 
-      </div>
-    </div>
-  </section>
+<section class="about" id="about">
+<div class="container">
 
-  <section class="community" id="community">
-    <div class="container">
-      <h2>JOIN THE ZYCO COMMUNITY</h2>
-      <p>Play hard. Have fun. Make every match legendary.</p>
-      <a href="#home" class="btn primary">BACK TO TOP ↑</a>
-    </div>
-  </section>
+<div class="section-title">
+<h2>About Us</h2>
+<p>Technology meets creativity.</p>
+</div>
+
+<div class="about-content">
+<p>
+Welcome to Web Development. We focus on building
+beautiful, functional and responsive websites.
+Our goal is to help individuals, startups and
+businesses establish a strong online presence.
+</p>
+
+<div class="skills">
+<span>HTML5</span>
+<span>CSS3</span>
+<span>JavaScript</span>
+<span>Responsive Design</span>
+<span>SEO</span>
+<span>Web Security</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+
+<div class="section-title">
+<h2>Let's Work Together</h2>
+<p>Have a website project? Get in touch with us.</p>
+</div>
+
+<div class="contact-box">
+<h3>Start Your Project Today</h3>
+
+<p>📞 Phone: +91 9733280738</p>
+<p>📧 Email: rk5575444@gmail.com</p>
+
+<a class="btn"
+href="https://wa.me/919733280738"
+target="_blank"
+rel="noopener">
+Chat on WhatsApp
+</a>
+
+<a class="btn btn-outline"
+href="mailto:rk5575444@gmail.com">
+Send Email
+</a>
+
+</div>
+</div>
+</section>
 
 </main>
 
 <footer>
-  <div class="container">
-    <a href="#home" class="logo">ZYCO GAMING</a>
-    <p>Gaming is not just a game. It's a passion.</p>
-    <p>© 2026 ZYCO GAMING. All Rights Reserved.</p>
-  </div>
+<p>© 2026 Web Development. All Rights Reserved.</p>
+<p>Designed with creativity and technology.</p>
 </footer>
 
-<script>
-  const menuBtn = document.getElementById("menuBtn");
-  const navLinks = document.getElementById("navLinks");
-
-  menuBtn.addEventListener("click", function () {
-    const isOpen = navLinks.classList.toggle("active");
-    menuBtn.setAttribute("aria-expanded", isOpen);
-    menuBtn.textContent = isOpen ? "✕" : "☰";
-  });
-
-  document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", () => {
-      navLinks.classList.remove("active");
-      menuBtn.setAttribute("aria-expanded", "false");
-      menuBtn.textContent = "☰";
-    });
-  });
-</script>
-
-<!-- ZYCO GAMING ARENA -->
-<section class="gaming-arena" id="gaming">
-  <div class="gaming-container">
-
-    <div class="gaming-heading">
-      <span>WELCOME TO MY GAMING WORLD</span>
-      <h2>ZYCO <b>GAMING ARENA</b></h2>
-      <p>Play Smart. Aim Perfect. Dominate Every Match.</p>
-    </div>
-
-    <div class="gamer-profile">
-      <div class="gamer-avatar">Z</div>
-      <div>
-        <h3>ZYCO GAMER</h3>
-        <p>Free Fire India Creator</p>
-        <span class="online-dot">● ACTIVE GAMER</span>
-      </div>
-    </div>
-
-    <div class="gaming-cards">
-      <div class="game-card">
-        <span class="game-icon">🔥</span>
-        <h3>FREE FIRE INDIA</h3>
-        <p>Battle Royale Gaming</p>
-        <span class="game-tag">MAIN GAME</span>
-      </div>
-
-      <div class="game-card">
-        <span class="game-icon">🎯</span>
-        <h3>ONE TAP KING</h3>
-        <p>Precision Headshot Gameplay</p>
-        <span class="game-tag">HEADSHOT MODE</span>
-      </div>
-
-      <div class="game-card">
-        <span class="game-icon">⚡</span>
-        <h3>3 FINGER PRO</h3>
-        <p>Fast Movement & Control</p>
-        <span class="game-tag">GAMEPLAY STYLE</span>
-      </div>
-
-      <div class="game-card">
-        <span class="game-icon">👑</span>
-        <h3>ZYCO STYLE</h3>
-        <p>Funny Gaming & Epic Moments</p>
-        <span class="game-tag">CREATOR MODE</span>
-      </div>
-    </div>
-
-    <div class="gaming-footer">
-      <h2>READY TO ENTER THE ARENA?</h2>
-      <p>Follow ZYCO and Join the Gaming Community.</p>
-      
-    </div>
-
-<a href="https://www.instagram.com/zyco_gemar/"
-   target="_blank"
-   rel="noopener noreferrer">
-  FOLLOW ZYCO ↗
-</a>
-
-  </div>
-</section>
- 
-<!-- ZYCO SOCIAL MEDIA SECTION -->
-<section class="zyco-social" id="social">
-  <div class="social-container">
-
-    <span class="social-label">CONNECT WITH ME</span>
-    <h2>JOIN THE <b>ZYCO COMMUNITY</b></h2>
-    <p>Follow my gaming journey and enjoy epic moments!</p>
-
-    <div class="social-card">
-      <div class="social-icon">📸</div>
-      <div class="social-info">
-        <h3>Instagram</h3>
-        <p>@zyco_gemar</p>
-      </div>
-      <a href="https://www.instagram.com/zyco_gemar/"
-         target="_blank"
-         rel="noopener noreferrer">
-        FOLLOW ↗
-      </a>
-    </div>
-
-  </div>
-</section>
-  
-<!-- ZYCO GAMING BANNER -->
-<section class="zyco-hero-banner">
-  <img
-    src="zyco-banner.png"
-    alt="ZYCO GAMING - Play Smart Aim Perfect"
-  >
-</section>
-  
 </body>
 </html>
