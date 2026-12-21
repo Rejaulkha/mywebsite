@@ -1,372 +1,982 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<head> <meta name="google-site-verification" content="lFVZvjz3OT8OZI_W-H14gfuKK9CtwvsG0x7bbwoqOmc" />
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#070914">
-  <meta name="description" content="Rejaul creates modern, responsive websites and digital experiences for individuals and small businesses.">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Rejaul | Digital Services & Web Design</title>
+<title>ZYCO | Rejaul Khan - Web Developer & Designer</title>
 
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
-
-<meta name="description" content="Rejaul Digital Services offers web design, responsive website development, and digital solutions. Explore projects and contact Rejaul for your website needs.">
+<meta name="description" content="Rejaul Khan, known as ZYCO, is a web developer and designer creating modern, responsive and professional websites.">
+<meta name="keywords" content="ZYCO, Rejaul Khan, Web Developer, Web Designer, Website Development, Website Design">
+<meta name="author" content="Rejaul Khan">
 <meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080b16">
+
+<!-- Google Search Console Verification -->
+<meta name="google-site-verification" content="lFVZvjz3OT8OZI_W-H14gfuKK9CtwvsG0x7bbwoqOmc">
+
 <link rel="canonical" href="https://rejaulkha.github.io/mywebsite/">
 
-<meta property="og:title" content="Rejaul Digital Services | Web Design">
-<meta property="og:description" content="Explore web design, website projects, and digital services by Rejaul.">
-<meta property="og:url" content="https://rejaulkha.github.io/mywebsite/">
+<meta property="og:title" content="ZYCO | Rejaul Khan - Web Developer & Designer">
+<meta property="og:description" content="Build. Design. Innovate. Explore my web development and design portfolio.">
 <meta property="og:type" content="website">
-  
+<meta property="og:url" content="https://rejaulkha.github.io/mywebsite/">
+
+<style>
+:root {
+  --bg: #080b16;
+  --surface: #10182a;
+  --blue: #3985ff;
+  --cyan: #54d5ff;
+  --white: #f5f7ff;
+  --muted: #a0abc2;
+  --border: rgba(255,255,255,.10);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+section {
+  padding: 90px 0;
+  scroll-margin-top: 85px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-size: clamp(30px, 5vw, 43px);
+  margin-bottom: 10px;
+}
+
+.section-title h2 span {
+  color: var(--cyan);
+}
+
+.section-title p {
+  color: var(--muted);
+}
+
+.tag {
+  color: var(--cyan);
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 17px;
+}
+
+/* HEADER */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(8,11,22,.94);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: var(--cyan);
+}
+
+.nav-links {
+  display: flex;
+  gap: 27px;
+  align-items: center;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 14px;
+  color: var(--muted);
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--cyan);
+}
+
+.nav-cta {
+  padding: 10px 17px;
+  background: var(--blue);
+  color: white !important;
+  border-radius: 7px;
+}
+
+.menu-btn {
+  display: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: white;
+  padding: 7px 12px;
+  font-size: 23px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-block;
+  padding: 13px 23px;
+  border-radius: 8px;
+  background: linear-gradient(120deg, var(--blue), #1763e8);
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(57,133,255,.25);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--blue);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 85% 40%, rgba(45,110,255,.20), transparent 45%),
+    var(--bg);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.hero h1 {
+  font-size: clamp(43px, 6vw, 72px);
+  line-height: 1.12;
+  margin-bottom: 18px;
+}
+
+.hero h1 span {
+  color: var(--cyan);
+}
+
+.hero h3 {
+  color: #d6e5ff;
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.hero-text {
+  color: var(--muted);
+  max-width: 530px;
+  margin-bottom: 28px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.availability {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 28px;
+}
+
+.dot {
+  display: inline-block;
+  height: 9px;
+  width: 9px;
+  border-radius: 50%;
+  background: #35df91;
+  margin-right: 7px;
+}
+
+.hero-image {
+  position: relative;
+  padding: 12px;
+  border: 1px solid rgba(84,213,255,.3);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: 0 20px 65px rgba(0,0,0,.3);
+}
+
+.hero-image img {
+  height: 370px;
+  border-radius: 12px;
+}
+
+.image-caption {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  padding: 10px 16px;
+  background: rgba(8,11,22,.92);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--cyan);
+  font-size: 13px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.about-image img {
+  height: 340px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+}
+
+.about-content h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  padding: 27px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: .3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--blue);
+}
+
+.skill-icon {
+  font-size: 33px;
+  margin-bottom: 12px;
+}
+
+.skill-card h3 {
+  margin-bottom: 9px;
+}
+
+.skill-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* SERVICES */
+
+.services {
+  background: #0a1020;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.service-card {
+  padding: 30px;
+  background: linear-gradient(145deg,#111c32,#0c1221);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  transition: .3s;
+}
+
+.service-card:hover {
+  border-color: var(--cyan);
+  transform: translateY(-5px);
+}
+
+.service-icon {
+  font-size: 35px;
+  margin-bottom: 14px;
+}
+
+.service-card h3 {
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 25px;
+}
+
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--blue);
+}
+
+.project-card img {
+  height: 240px;
+}
+
+.project-info {
+  padding: 24px;
+}
+
+.project-info p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 10px 0 16px;
+}
+
+.project-link {
+  color: var(--cyan);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* CONTACT */
+
+.contact {
+  background: #0a1020;
+}
+
+.contact-box {
+  max-width: 760px;
+  margin: auto;
+  padding: 45px 25px;
+  text-align: center;
+  background:
+    radial-gradient(circle at top,rgba(57,133,255,.16),transparent 65%),
+    var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+}
+
+.contact-box h2 {
+  font-size: clamp(28px,5vw,40px);
+  margin-bottom: 15px;
+}
+
+.contact-box h2 span {
+  color: var(--cyan);
+}
+
+.contact-box p {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 28px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+footer .logo {
+  font-size: 25px;
+}
+
+footer span {
+  color: var(--cyan);
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .hero-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 80px 0;
+  }
+
+  .hero-image {
+    max-width: 600px;
+  }
+
+  .skills-grid,
+  .services-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width:650px) {
+  section {
+    padding: 70px 0;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: #0c1221;
+    flex-direction: column;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .skills-grid,
+  .services-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image img {
+    height: 250px;
+  }
+
+  .about-image img {
+    height: 250px;
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+
+  .contact-box {
+    padding: 30px 18px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
 </head>
-"<meta name="google-site-verification" content="lFVZvjz3OT8OZI_W-H14gfuKK9CtwvsG0x7bbwoqOmc" />"
+
 <body>
 
-<header class="header">
-  <div class="container nav">
-    <a href="#home" class="logo" aria-label="Rejaul home">
-      Rejaul<span>.</span>
-    </a>
+<!-- NAVIGATION -->
 
-    <button
-      class="menu-toggle"
-      id="menuToggle"
-      aria-label="Open navigation menu"
-      aria-controls="mainNav"
-      aria-expanded="false"
-      type="button"
-    >
+<header>
+  <div class="container navbar">
+
+    <a href="#home" class="logo">ZYCO.</a>
+
+    <button class="menu-btn"
+      id="menuBtn"
+      aria-label="Toggle menu"
+      aria-expanded="false">
       ☰
     </button>
 
-    <nav id="mainNav" aria-label="Main navigation">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact" class="nav-cta">Let's Talk ↗</a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact ↗</a></li>
+      </ul>
     </nav>
+
   </div>
 </header>
 
 <main>
-  
-<button id="micBtn" type="button" aria-label="Welcome voice">
-  🎤 Speak
-</button>
-  
 
-  <section id="home" class="hero">
-    <div class="container hero-content">
-      <p class="tag">✦ DIGITAL DESIGN & CREATIVE SOLUTIONS</p>
+<!-- HOME -->
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div class="reveal">
+
+      <p class="tag">WELCOME TO MY PORTFOLIO</p>
 
       <h1>
-        Build your vision.<br>
-        <span>Grow your future.</span>
+        I'm Rejaul<br>
+        <span>Khan.</span>
       </h1>
 
-      <p class="intro">
-        I create clean, modern and responsive digital experiences
-        that help individuals and small businesses build their
-        online presence.
+      <h3>Web Developer & Designer</h3>
+
+      <p class="hero-text">
+        I create modern, responsive and professional
+        websites that help businesses and individuals
+        build a strong digital presence.
       </p>
 
-      <div class="buttons">
-        <a href="#projects" class="btn primary">Explore My Work ↗</a>
-        <a href="#contact" class="btn secondary">Let's Connect</a>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">Explore My Work ↗</a>
+        <a href="#contact" class="btn btn-outline">Hire Me</a>
       </div>
 
-      <p class="hero-note">
-        <span class="status-dot"></span>
-        Available for projects and collaborations
-      </p>
-    </div>
-
-    <div class="hero-glow" aria-hidden="true"></div>
-  </section>
-
-  <section id="about" class="section">
-    <div class="container about-grid">
-      <div>
-        <p class="tag">01 — ABOUT ME</p>
-        <h2>Turning ideas into <span>digital experiences.</span></h2>
-      </div>
-
-      <div>
-        <p class="text">
-          Hi, I'm Rejaul. I enjoy building websites and exploring
-          creative technology. My focus is on simple design,
-          responsive layouts and useful digital solutions.
-        </p>
-
-        <p class="text">
-          My goal is to help people and small businesses present
-          their ideas professionally online.
-        </p>
-
-        <a href="#contact" class="text-link">Have a project in mind? Let's talk ↗</a>
-      </div>
-    </div>
-
-    <div class="container stats">
-      <div>
-        <strong>Responsive</strong>
-        <span>Mobile-friendly layouts</span>
-      </div>
-      <div>
-        <strong>Creative</strong>
-        <span>Modern visual design</span>
-      </div>
-      <div>
-        <strong>Focused</strong>
-        <span>Practical digital solutions</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="services" class="section services">
-    <div class="container">
-      <p class="tag">02 — WHAT I DO</p>
-      <h2>Services built around <span>your goals.</span></h2>
-
-      <p class="section-intro">
-        Digital services to help bring your ideas to life.
+      <p class="availability">
+        <span class="dot"></span>
+        Open to projects and collaborations
       </p>
 
-      <div class="cards">
-        <article class="card">
-          <div class="icon">01 / WEB</div>
-          <h3>Web Design</h3>
-          <p>
-            Clean, modern and mobile-friendly websites for
-            personal brands and small businesses.
-          </p>
-          <a href="#contact" class="text-link">Discuss a website ↗</a>
-        </article>
+    </div>
 
-        <article class="card">
-          <div class="icon">02 / VIDEO</div>
-          <h3>Video Editing</h3>
-          <p>
-            Engaging edits for social media, YouTube and
-            creative digital content.
-          </p>
-          <a href="#contact" class="text-link">Discuss a project ↗</a>
-        </article>
+    <div class="hero-image reveal">
+      <img
+        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85"
+        alt="Professional web development workspace">
 
-        <article class="card">
-          <div class="icon">03 / DIGITAL</div>
-          <h3>Digital Solutions</h3>
-          <p>
-            Practical digital support for online projects
-            and small business needs.
-          </p>
-          <a href="#contact" class="text-link">Explore solutions ↗</a>
-        </article>
+      <div class="image-caption">
+        Creative Web Development
       </div>
     </div>
-  </section>
 
-  <section id="projects" class="section projects">
-    <div class="container">
-      <p class="tag">03 — SELECTED WORK</p>
-      <h2>Projects & <span>experiments.</span></h2>
-
-      <p class="section-intro">
-        A look at my website development and creative journey.
-      </p>
-
-      <div class="project-grid">
-        <article class="project">
-          <div class="project-top">
-            <span>PROJECT 01</span>
-            <span>↗</span>
-          </div>
-          <h3>Personal Website</h3>
-          <p>
-            A responsive portfolio and digital services website
-            built with HTML, CSS and JavaScript.
-          </p>
-          <span class="project-label">HTML · CSS · JavaScript</span>
-        </article>
-
-        <article class="project">
-          <div class="project-top">
-            <span>PROJECT 02</span>
-            <span>↗</span>
-          </div>
-          <h3>Flask Web Backend</h3>
-          <p>
-            A learning project exploring backend routes,
-            JSON APIs and contact form integration.
-          </p>
-          <span class="project-label">Python · Flask · API</span>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="section contact">
-    <div class="container contact-box">
-      <p class="tag">04 — GET IN TOUCH</p>
-      <h2>Have an idea?<br><span>Let's build it together.</span></h2>
-
-      <p class="text">
-        Tell me about your project, website or creative idea.
-        Let's explore how we can bring it to life.
-      </p>
-
-      <a
-        href="mailto:rk5575444@gmail.com?subject=Website%20Project%20Inquiry"
-        class="btn primary"
-      >
-        Email Me ↗
-      </a>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="container footer-content">
-    <a href="#home" class="logo">Rejaul<span>.</span></a>
-    <p>© 2026 Rejaul. Built with creativity.</p>
-    <a href="#home" class="text-link">Back to top ↑</a>
   </div>
-</footer>
-<!-- Rejaul Voice Assistant -->
-<div class="voice-assistant" id="voiceAssistant">
-  <button
-    class="voice-launcher"
-    id="voiceAssistantToggle"
-    type="button"
-    aria-expanded="false"
-    aria-controls="voiceAssistantPanel"
-  >
-    🎙️ Voice Assistant
-  </button>
+</section>
 
-  <section
-    class="voice-panel"
-    id="voiceAssistantPanel"
-    aria-label="Voice Assistant"
-    hidden
-  >
-    <div class="voice-header">
-      <div>
-        <h2>Rejaul Assistant</h2>
-        <p>বাংলা ও English-এ কথা বলুন</p>
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <p class="tag">01 — ABOUT ME</p>
+      <h2>About <span>Me</span></h2>
+      <p>Learn more about my passion and work.</p>
+    </div>
+
+    <div class="about-grid">
+
+      <div class="about-image reveal">
+        <img
+          src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85"
+          alt="Website analytics and digital workspace">
       </div>
 
-      <button
-        type="button"
-        id="voiceAssistantClose"
-        aria-label="Close assistant"
-      >✕</button>
-    </div>
+      <div class="about-content reveal">
 
-    <div
-      class="voice-messages"
-      id="voiceMessages"
-      aria-live="polite"
-    >
-      <p class="voice-message assistant-message">
-        নমস্কার! আমি কীভাবে সাহায্য করতে পারি?
-        <br />
-        Hello! How can I help you?
-      </p>
-    </div>
+        <h3>Turning Ideas Into Digital Experiences</h3>
 
-    <p id="voiceStatus" role="status">
-      Ready / প্রস্তুত
-    </p>
+        <p>
+          Hello! I'm Rejaul Khan, known as ZYCO.
+          I'm passionate about web development,
+          professional website design and creative technology.
+        </p>
 
-    <div class="voice-controls">
-      <button id="voiceMic" type="button">
-        🎤 Speak
-      </button>
+        <p>
+          I focus on creating clean designs,
+          responsive layouts and useful digital experiences.
+        </p>
 
-      <select id="voiceLanguage" aria-label="Voice language">
-        <option value="bn-IN">বাংলা</option>
-        <option value="en-IN">English</option>
-      </select>
-    </div>
+        <p>
+          I'm continuously learning and improving my
+          skills through practical website projects.
+        </p>
 
-    <form id="voiceChatForm">
-      <label class="sr-only" for="voiceInput">
-        Ask the assistant
-      </label>
+        <a href="#contact" class="btn">Let's Connect ↗</a>
 
-      <input
-        id="voiceInput"
-        type="text"
-        placeholder="কথা লিখুন / Type a message"
-        autocomplete="off"
-      />
+      </div>
 
-      <button type="submit">Send</button>
-    </form>
-
-    <p class="voice-note">
-      Microphone ব্যবহারের জন্য browser permission প্রয়োজন।
-    </p>
-  </section>
-</div>
-<script src="js/voice-assistant.js" defer></script>
-</body> 
-<section id="portfolio" class="portfolio-section">
-  <div class="portfolio-container">
-    <p class="portfolio-label">MY WORK</p>
-    <h2>My Portfolio</h2>
-    <p class="portfolio-intro">
-      Explore my website project and digital services.
-    </p>
-
-    <div class="portfolio-grid">
-      <article class="portfolio-card">
-        <div class="portfolio-preview">
-          <span>01</span>
-          <h3>Rejaul Digital Services</h3>
-        </div>
-        <div class="portfolio-content">
-          <p>Website Design · Responsive Layout</p>
-          <p>
-            My personal digital services website,
-            built with HTML, CSS and JavaScript.
-          </p>
-          <a href="https://rejaulkha.github.io/mywebsite/"
-             target="_blank" rel="noopener noreferrer">
-            View Live Website →
-          </a>
-        </div>
-      </article>
-
-      <article class="portfolio-card">
-        <div class="portfolio-preview">
-          <span>02</span>
-          <h3>Web Design Services</h3>
-        </div>
-        <div class="portfolio-content">
-          <p>Web Design · Landing Pages</p>
-          <p>
-            I can help create a website tailored
-            to your project and business needs.
-          </p>
-          <a href="services.html">Explore Services →</a>
-        </div>
-      </article>
-    </div>
-
-    <div class="portfolio-contact">
-      <h3>Have a project in mind?</h3>
-      <p>Let's discuss your website requirements.</p>
-      <a href="contact.html" class="portfolio-button">
-        Contact Me
-      </a>
     </div>
   </div>
 </section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <p class="tag">02 — MY EXPERTISE</p>
+      <h2>My <span>Skills</span></h2>
+      <p>Technologies and areas I'm developing.</p>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🌐</div>
+        <h3>HTML5</h3>
+        <p>Creating structured and accessible website content.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🎨</div>
+        <h3>CSS3</h3>
+        <p>Modern layouts, styling and responsive interfaces.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <p>Learning interactive features and dynamic experiences.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">📱</div>
+        <h3>Responsive Design</h3>
+        <p>Designing websites for mobile, tablet and desktop.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🔍</div>
+        <h3>SEO Basics</h3>
+        <p>Page titles, descriptions and search optimization.</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🛠️</div>
+        <h3>Website Testing</h3>
+        <p>Testing links, layouts and common website errors.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <p class="tag">03 — WHAT I DO</p>
+      <h2>My <span>Services</span></h2>
+      <p>Professional web solutions for your ideas.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card reveal">
+        <div class="service-icon">💻</div>
+        <h3>Website Development</h3>
+        <p>
+          Modern and functional websites
+          built with clean code.
+        </p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon">🎨</div>
+        <h3>Website Design</h3>
+        <p>
+          Creative and professional website
+          layouts for brands and businesses.
+        </p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon">📱</div>
+        <h3>Responsive Design</h3>
+        <p>
+          Mobile-friendly websites
+          for every screen size.
+        </p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon">🏢</div>
+        <h3>Business Websites</h3>
+        <p>
+          Professional online presence
+          for businesses and companies.
+        </p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon">🔧</div>
+        <h3>Website Maintenance</h3>
+        <p>
+          Website updates, content changes
+          and basic bug fixing.
+        </p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon">🚀</div>
+        <h3>SEO Optimization</h3>
+        <p>
+          Basic on-page SEO and
+          search visibility improvements.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <p class="tag">04 — MY WORK</p>
+      <h2>My <span>Projects</span></h2>
+      <p>Selected website design and development work.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal">
+
+        <img
+          src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=85"
+          alt="Modern personal portfolio website design">
+
+        <div class="project-info">
+          <h3>ZYCO Personal Portfolio</h3>
+
+          <p>
+            My personal web development and design portfolio,
+            built with HTML, CSS and JavaScript.
+          </p>
+
+          <span class="project-link">
+            HTML · CSS · JavaScript
+          </span>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <p class="tag">05 — GET IN TOUCH</p>
+      <h2>Contact <span>Me</span></h2>
+      <p>Let's discuss your next website project.</p>
+    </div>
+
+    <div class="contact-box reveal">
+
+      <h2>
+        Have an Idea?<br>
+        <span>Let's Build It Together.</span>
+      </h2>
+
+      <p>
+        Have a website or design project in mind?
+        Send me a message and let's discuss it.
+      </p>
+
+      <div class="contact-buttons">
+
+        <!-- Replace with your real WhatsApp number -->
+        <a class="btn"
+           href="https://wa.me/919733280738"
+           target="_blank"
+           rel="noopener noreferrer">
+          WhatsApp Me ↗
+        </a>
+
+        <a class="btn btn-outline"
+           href="mailto:rk5575444@gmail.com?subject=Website%20Project%20Inquiry">
+          Email Me ↗
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container footer-content">
+
+    <a href="#home" class="logo">ZYCO.</a>
+
+    <p>
+      © <span id="year"></span> Rejaul Khan.
+      All Rights Reserved.
+    </p>
+
+    <a href="#home">Back to Top ↑</a>
+
+  </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// Mobile navigation
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+
+  const opened = navLinks.classList.toggle("active");
+
+  menuBtn.setAttribute("aria-expanded", opened);
+  menuBtn.textContent = opened ? "✕" : "☰";
+
+});
+
+// Close menu after selecting a section
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    navLinks.classList.remove("active");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.textContent = "☰";
+
+  });
+
+});
+
+// Automatic copyright year
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+// Scroll animation
+
+const observer = new IntersectionObserver((entries) => {
+
+  entries.forEach(entry => {
+
+    if (entry.isIntersecting) {
+
+      entry.target.classList.add("show");
+      observer.unobserve(entry.target);
+
+    }
+
+  });
+
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+</script>
+
+</body>
 </html>
